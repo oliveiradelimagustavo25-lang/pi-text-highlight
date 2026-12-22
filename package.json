@@ -1,0 +1,49 @@
+{
+  "name": "pi-text-highlight",
+  "version": "1.0.0",
+  "description": "Display-only transcript text highlighting for Pi fullscreen TUI with interval paint and range erase",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "pi-coding-agent",
+    "extension",
+    "highlight",
+    "tui",
+    "fullscreen"
+  ],
+  "files": [
+    "extensions",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "pi": {
+    "extensions": [
+      "./extensions/text-highlight.ts"
+    ]
+  },
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*"
+  },
+  "peerDependenciesMeta": {
+    "@earendil-works/pi-coding-agent": {
+      "optional": true
+    },
+    "@earendil-works/pi-tui": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@earendil-works/pi-tui": "1.10.0"
+  },
+  "scripts": {
+    "check": "node --experimental-strip-types --check extensions/text-highlight.ts",
+    "test": "node --experimental-strip-types --test tests/regression.test.mjs"
+  }
+}
